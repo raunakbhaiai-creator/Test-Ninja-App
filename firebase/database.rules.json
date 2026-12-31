@@ -1,0 +1,42 @@
+{
+  "rules": {
+    "appSettings": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')"
+    },
+    "notifications": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')"
+    },
+    "tests": {
+      ".read": "auth != null",
+      ".write": "auth != null && (auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')"
+    },
+    "questions": {
+      ".read": "auth != null && (auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')",
+      ".write": "auth != null && (auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')"
+    },
+    "students": {
+      ".read": "auth != null && (auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')",
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')",
+        ".write": "auth != null && (auth.uid === $uid || auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')"
+      }
+    },
+    "results": {
+      ".read": "auth != null && (auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')",
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')",
+        ".write": "auth != null && (auth.uid === $uid || auth.token.admin === true || auth.uid === 'PKXUd3HNwQR52ijWSSuz10uFaHG3')"
+      }
+    },
+    "testLeaderboard": {
+      "$testId": {
+        ".read": "auth != null",
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Test Ninja",
+  "description": "Premium bilingual online examination platform with CBT exam engine, Firebase Auth and Realtime Database sync, analytics, and secure Admin Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

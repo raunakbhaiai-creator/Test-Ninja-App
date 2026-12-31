@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Test Ninja</string>
+    <string name="brand_name">TEST NINJA</string>
+    <string name="brand_subtext">By Subhash Gupta</string>
+    <string name="brand_tagline">Test Karo • Seekho • Safal Bano</string>
+    <string name="cd_brand_crest">Test Ninja Official Logo</string>
+    <string name="cd_hero_banner">Competitive Exam Arena Banner</string>
+    <string name="cd_trophy_badge">Achievement Trophy Badge</string>
+    <string name="cd_student_avatar">Student Profile Photo</string>
+    <string name="cd_back">Navigate Back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_admin_shield">Admin Studio</string>
+    <string name="cd_language_toggle">Toggle Hindi and English Language</string>
+    <string name="cd_timer">Exam Countdown Timer</string>
+</resources>
